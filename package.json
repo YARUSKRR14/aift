@@ -1,0 +1,12 @@
+{
+  "name": "render-neon-connect",
+  "version": "1.0.0",
+  "description": "Render와 Neon DB 연결 테스트",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.0"
+  }
+}
